@@ -10,7 +10,7 @@ To share it as an installable app:
 It then works offline.
 
 Change the words: open index.html, find the line starting "const WORDS=" and edit the pairs.
-Words after the first 20 are the five challenge words (backflip + new color).
-In the first 20 words he spells the first part (the ink/ank/onk/unk pattern is shown). In the challenge words he spells the second part.
+The first 20 pairs are the regular words: ["part he spells","part shown"], e.g. ["tr","y"] for try.
+The last 5 pairs are the challenge words (backflip + new color): ["part shown","part he spells"].
 
 Tip: if the word sounds do not play, make sure the volume is up, silent mode is off, and use Safari or Chrome.

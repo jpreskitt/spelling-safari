@@ -59,15 +59,15 @@ canvas{width:100%;height:auto;aspect-ratio:240/130;image-rendering:pixelated;bor
 <div class="panel"><div class="row" id="wd" aria-live="polite"></div>
 <div class="row" id="tl"></div>
 <div class="msg" id="mg"></div>
-<div class="act"><button onclick="say(cur.w)">🔊 Hear</button><button onclick="peek()">👀 Peek</button><button id="nx" onclick="nextWord()" hidden>Next ➡</button></div></div></div>
+<div class="act"><button onclick="say(cur.w)">🔊 Hear</button><button id="nx" onclick="nextWord()" hidden>Next ➡</button></div></div></div>
 </section></div>
 <script>
-const WORDS=[["i","nk"],["s","ink"],["th","ink"],["s","ank"],["t","ank"],["b","ank"],["pr","ank"],["d","unk"],["j","unk"],["tr","unk"],["sl","unk"],["ch","unk"],["h","onk"],["b","onk"],["fl","unk"],["sk","unk"],["bl","ank"],["d","onkey"],["t","inker"],["st","inky"],["thank","ful"],["wrin","kled"],["zon","ked"],["cra","nky"],["river","bank"]];
+const WORDS=[["tr","y"],["wh","y"],["mod","ify"],["butt","erfly"],["sat","isfy"],["re","cycle"],["occ","upy"],["my","self"],["ma","ny"],["mem","ory"],["on","ly"],["ang","ry"],["coun","try"],["stu","dy"],["ev","ery"],["my","th"],["typ","ical"],["mys","tery"],["sys","tem"],["cry","stal"],["sudd","enly"],["mys","tery"],["sym","ptom"],["cyc","lone"],["typ","hoon"]];
 const CHS=20;
 const $=s=>document.querySelector(s);
 let stars=0,done={},G=null,cur=null;
-try{stars=+localStorage.getItem("jss_stars")||0;done=JSON.parse(localStorage.getItem("jss_done3")||"{}")}catch(e){}
-function save(){try{localStorage.setItem("jss_stars",stars);localStorage.setItem("jss_done3",JSON.stringify(done))}catch(e){}}
+try{stars=+localStorage.getItem("jss_stars")||0;done=JSON.parse(localStorage.getItem("jss_done4")||"{}")}catch(e){}
+function save(){try{localStorage.setItem("jss_stars",stars);localStorage.setItem("jss_done4",JSON.stringify(done))}catch(e){}}
 const shuffle=a=>{a=[...a];for(let k=a.length-1;k>0;k--){const j=Math.random()*(k+1)|0;[a[k],a[j]]=[a[j],a[k]]}return a};
 /* speech */
 let voice=null;
